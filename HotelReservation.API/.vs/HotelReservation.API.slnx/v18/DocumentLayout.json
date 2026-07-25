@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\migrations\\20260626103526_addpaymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\migrations\\20260626103526_addpaymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\controllers\\roomscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|c:\\users\\abdihakiim inshaar\\source\\repos\\hotelreservation.api\\hotelreservation.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{131930D6-ACD6-5AFA-4CCA-0BE75E87A48D}|HotelReservation.API\\HotelReservation.API.csproj|solutionrelative:hotelreservation.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "HotelReservation.API\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwFwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T05:41:51.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoomsController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\RoomsController.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Controllers\\RoomsController.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\RoomsController.cs",
+              "RelativeToolTip": "HotelReservation.API\\Controllers\\RoomsController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowGAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T05:06:18.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Reservation.cs",
+              "RelativeToolTip": "HotelReservation.API\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T15:12:41.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "HotelReservation.API\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAC8BAAAAAAAAAAAmwDgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T03:43:55.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260626103526_AddPaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Migrations\\20260626103526_AddPaymentStatus.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Migrations\\20260626103526_AddPaymentStatus.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Migrations\\20260626103526_AddPaymentStatus.cs",
+              "RelativeToolTip": "HotelReservation.API\\Migrations\\20260626103526_AddPaymentStatus.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAwwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T16:29:58.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Payment.cs",
+              "RelativeToolTip": "HotelReservation.API\\Models\\Payment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T16:05:21.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "HotelReservation.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T16:22:07.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "HotelReservation.API\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAIAwwLIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T06:23:08.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "HotelReservation.API\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\Models\\Customer.cs",
+              "RelativeToolTip": "HotelReservation.API\\Models\\Customer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswBYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T04:51:03.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "HotelReservation.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Abdihakiim inshaar\\source\\repos\\HotelReservation.API\\HotelReservation.API\\appsettings.Development.json",
+              "RelativeToolTip": "HotelReservation.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-20T16:36:54.388Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
